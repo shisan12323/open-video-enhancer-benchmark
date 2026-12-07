@@ -1,0 +1,5 @@
+clip_id,label,source_resolution,enhanced_resolution,fps,source_bitrate_kbps,enhanced_bitrate_kbps,ssim_before_vs_1080p,ssim_after_vs_1080p,ssim_delta,local_pass_seconds,scene_url
+clip1-vhs-480p,1990s Archive 480p VHS Transfer,640x480,960x720,12,269.4,2013.5,0.7889,0.7963,+0.0074,0.27,https://www.aivideoenhancer.org/restore-old-video
+clip2-lowlight-night,Twilight Cafe Underexposed & High-ISO Grain,854x480,1280x720,24,286.3,1969.3,0.4184,0.8411,+0.4227,0.30,https://www.aivideoenhancer.org/brighten-dark-video
+clip3-social-compressed,Coastal Travel Heavy 217 kbps Social Re-Encode,640x360,1280x720,24,217.5,1014.4,0.9368,0.9413,+0.0045,0.28,https://www.aivideoenhancer.org/fix-blurry-video
+clip4-anime-cel,270p 2D Cel-Shaded Anime Coastal Train,480x270,960x540,24,202.1,1067.2,0.8481,0.8623,+0.0142,0.20,https://www.aivideoenhancer.org/anime-video-upscaler

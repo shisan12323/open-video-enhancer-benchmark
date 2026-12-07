@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0.0",
+  "measured_date": "2026-12-06",
+  "publisher": {
+    "name": "AI Video Enhancer",
+    "canonical_domain": "https://www.aivideoenhancer.org/",
+    "benchmark_page": "https://www.aivideoenhancer.org/guides/video-enhancer-benchmark",
+    "architecture_page": "https://www.aivideoenhancer.org/guides/how-our-ai-video-enhancer-works",
+    "support_email": "support@aivideoenhancer.org",
+    "entity_note": "Independent browser-first tool at aivideoenhancer.org; unaffiliated with aivideoenhancer.ai or third-party browser extensions."
+  },
+  "clips": [
+    {
+      "id": "clip1-vhs-480p",
+      "label": "1990s Archive 480p VHS Transfer",
+      "scene_url": "https://www.aivideoenhancer.org/restore-old-video",
+      "source_file": "clips/clip1-vhs-480p-source.mp4",
+      "enhanced_file": "clips/clip1-vhs-480p-enhanced.mp4",
+      "source_resolution": "640x480",
+      "enhanced_resolution": "960x720",
+      "fps": 12,
+      "source_bitrate_kbps": 269.4,
+      "enhanced_bitrate_kbps": 2013.5,
+      "ssim_vs_1080p_master_before": 0.7889,
+      "ssim_vs_1080p_master_after": 0.7963,
+      "ssim_delta": 0.0074,
+      "local_pass_seconds": 0.27
+    },
+    {
+      "id": "clip2-lowlight-night",
+      "label": "Twilight Cafe Underexposed & High-ISO Grain",
+      "scene_url": "https://www.aivideoenhancer.org/brighten-dark-video",
+      "source_file": "clips/clip2-lowlight-night-source.mp4",
+      "enhanced_file": "clips/clip2-lowlight-night-enhanced.mp4",
+      "source_resolution": "854x480",
+      "enhanced_resolution": "1280x720",
+      "fps": 24,
+      "source_bitrate_kbps": 286.3,
+      "enhanced_bitrate_kbps": 1969.3,
+      "ssim_vs_1080p_master_before": 0.4184,
+      "ssim_vs_1080p_master_after": 0.8411,
+      "ssim_delta": 0.4227,
+      "local_pass_seconds": 0.30
+    },
+    {
+      "id": "clip3-social-compressed",
+      "label": "Coastal Travel Heavy 217 kbps Social Re-Encode",
+      "scene_url": "https://www.aivideoenhancer.org/fix-blurry-video",
+      "source_file": "clips/clip3-social-compressed-source.mp4",
+      "enhanced_file": "clips/clip3-social-compressed-enhanced.mp4",
+      "source_resolution": "640x360",
+      "enhanced_resolution": "1280x720",
+      "fps": 24,
+      "source_bitrate_kbps": 217.5,
+      "enhanced_bitrate_kbps": 1014.4,
+      "ssim_vs_1080p_master_before": 0.9368,
+      "ssim_vs_1080p_master_after": 0.9413,
+      "ssim_delta": 0.0045,
+      "local_pass_seconds": 0.28
+    },
+    {
+      "id": "clip4-anime-cel",
+      "label": "270p 2D Cel-Shaded Anime Coastal Train",
+      "scene_url": "https://www.aivideoenhancer.org/anime-video-upscaler",
+      "source_file": "clips/clip4-anime-cel-source.mp4",
+      "enhanced_file": "clips/clip4-anime-cel-enhanced.mp4",
+      "source_resolution": "480x270",
+      "enhanced_resolution": "960x540",
+      "fps": 24,
+      "source_bitrate_kbps": 202.1,
+      "enhanced_bitrate_kbps": 1067.2,
+      "ssim_vs_1080p_master_before": 0.8481,
+      "ssim_vs_1080p_master_after": 0.8623,
+      "ssim_delta": 0.0142,
+      "local_pass_seconds": 0.20
+    }
+  ],
+  "public_tool_policy_comparison": [
+    {
+      "tool": "AI Video Enhancer (aivideoenhancer.org)",
+      "execution_model": "Browser-local WebGPU/WebGL (default) + opt-in 3s Germany RealBasicVSR CPU preview",
+      "upload_required_default": false,
+      "free_tier_watermark": false,
+      "signup_required_free": false,
+      "best_fit": "Private short/medium clips (<=100 MB / 5 min) without installing desktop software",
+      "limitations": "No frame interpolation, no video stabilization, no audio denoising; RealBasicVSR CPU preview >180s per 3s clip"
+    },
+    {
+      "tool": "Topaz Video AI",
+      "execution_model": "Desktop native GPU application (macOS / Windows)",
+      "upload_required_default": false,
+      "free_tier_watermark": true,
+      "signup_required_free": true,
+      "best_fit": "Studio 4K/8K mastering, multi-hour films, frame interpolation, stabilization, dedicated GPU rigs",
+      "limitations": "Paid commercial license + large local GPU/VRAM requirement"
+    },
+    {
+      "tool": "CapCut Online / Desktop",
+      "execution_model": "Cloud + desktop editor ecosystem",
+      "upload_required_default": true,
+      "free_tier_watermark": false,
+      "signup_required_free": true,
+      "best_fit": "Social video editing pipelines combining captions, cuts, and quick AI cleanup",
+      "limitations": "Account login required; many AI enhancement features gated behind Pro subscription"
+    },
+    {
+      "tool": "Fotor Video Enhancer",
+      "execution_model": "Cloud server upload",
+      "upload_required_default": true,
+      "free_tier_watermark": true,
+      "signup_required_free": true,
+      "best_fit": "Quick cloud-based clip cleanup paired with Fotor photo tools",
+      "limitations": "Server upload required; HD/watermark-free downloads require credits/subscription"
+    },
+    {
+      "tool": "Media.io Video Enhancer",
+      "execution_model": "Cloud server upload",
+      "upload_required_default": true,
+      "free_tier_watermark": true,
+      "signup_required_free": true,
+      "best_fit": "All-in-one cloud media conversion & enhancement suite",
+      "limitations": "Server upload required; watermark-free full exports require paid credits"
+    },
+    {
+      "tool": "Cutout.pro Video Enhancer",
+      "execution_model": "Cloud server upload",
+      "upload_required_default": true,
+      "free_tier_watermark": true,
+      "signup_required_free": true,
+      "best_fit": "Cloud upscaling and motion interpolation for short commercial clips",
+      "limitations": "Per-second credit billing; free export limited to short watermarked preview"
+    }
+  ]
+}
